@@ -30,24 +30,6 @@ My work so far sits in three areas: applied machine learning (scikit-learn, XGBo
 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 
-# 💼 Experience & Projects
-
-**AI Developer — NEXA AI Multi-Model Platform** · Sep 2026
-
-A platform that puts three models behind one interface: credit-card fraud detection, house-price prediction and tomato leaf disease classification. XGBoost classifier, a stacking regressor, and a DenseNet121 CNN converted to TensorFlow Lite for 10 leaf classes, served by a FastAPI backend with a browser UI for CSV/Excel batch runs and image uploads. Predictions come with confidence scores, class probabilities and a Gemini-written explanation.
-
-**Full-Stack Developer — Wivsy E-Commerce Platform** · May – Jul 2026
-
-Bilingual Arabic/English store built with PHP, MySQL, JavaScript, HTML and CSS: product catalogue, customer accounts, cart, checkout and an admin dashboard on 25+ MySQL tables and 40+ PHP endpoints. Integrated the Kashier payment gateway with server-side verification and webhooks, plus cash-on-delivery orders, invoice export, backups and visitor analytics.
-
-**Software QA Engineer — E-Commerce Testing Graduation Project** · Apr – Jun 2026
-
-Full STLC across 19 user stories and 700+ test cases, 160+ REST API tests in Postman, and end-to-end flows automated with Selenium WebDriver, TestNG and Maven. Reported 19 web and 7 mobile defects with severity, priority and reproduction steps.
-
-**SignBridge — On-Device ASL Fingerspelling Recognition** · Dec 2026
-
-Android app in Kotlin that reads ASL fingerspelling from the camera and turns it into text and speech, fully offline. CameraX and MediaPipe hand landmarks feed a Random Forest ported from scikit-learn to run on-device, with Supabase accounts, per-user saved messages, A–Z lessons, camera quizzes and text-to-speech. [Repository](https://github.com/faris-con/SignBridge)
-
 # 🎓 Education & Training
 
 - **El Salheya El Gadida University (SGU)** — Computer Science, Faculty of Computers and Information Science · Oct 2024 – Jun 2028
