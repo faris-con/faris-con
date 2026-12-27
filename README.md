@@ -1,13 +1,6 @@
 # 💫 About Me:
 I'm an AI engineer and a Computer Science student at El Salheya El Gadida University (SGU), graduating in 2028. I build machine learning systems end to end: preparing the data, training and evaluating the model, then shipping the API or the mobile app around it.
 
-I completed the Digital Egypt Pioneers Initiative (DEPI) Software Testing track in July 2026 and ranked 2nd among all DEPI trainees at ITC. I'm also an IEEE Student Initiative Organizer, CS Team Leader at AIM Club, and HR at the LUMA student club.
-
-My work so far sits in three areas: applied machine learning (scikit-learn, XGBoost, TensorFlow/Keras, and LLM applications with LangGraph and the Gemini API), full-stack development (PHP/MySQL, FastAPI), and software testing (STLC, API testing, Selenium automation).
-
-## 🌐 Socials:
-I'm an AI engineer and a Computer Science student at El Salheya El Gadida University (SGU), graduating in 2028. I build machine learning systems end to end: preparing the data, training and evaluating the model, then shipping the API or the mobile app around it.
-
 I completed the Digital Egypt Pioneers Initiative (DEPI) Software Testing track in July 2026 and ranked 2nd among all DEPI trainees at ITC. I'm also an IEEE Student Initiative Organizer.
 
 My work so far sits in three areas: applied machine learning (scikit-learn, XGBoost, TensorFlow/Keras, and LLM applications with LangGraph and the Gemini API), full-stack development (PHP/MySQL, FastAPI), and software testing (STLC, API testing, Selenium automation).
